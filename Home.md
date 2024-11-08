@@ -1,5 +1,7 @@
 Hello! KnitScape-2024 is a design tool for slip and tuck colorwork knit patterns developed by Hannah Twigg-Smith as part of her PhD research at Machine Agency.
 
+![The knitscape interface used to design a hexagon pattern](https://github.com/machineagency/knitscape-2024/blob/main/assets/images/hexQuilt.gif)
+
 # [You can use KnitScape-2024 here!](http://machineagency.github.io/knitscape-2024)
 
 KnitScape-2024 is specifically the version of KnitScape described in this 2024 research paper:
