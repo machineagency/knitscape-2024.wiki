@@ -10,5 +10,6 @@ For the latest in experimental knitting design and simulation tools by Hannah, g
 
 This wiki includes some basic documentation for how to get started in KnitScape-2024! Jump to:
 * [What is slip and tuck colorwork](What-is-slip-and-tuck-colorwork)
-
+* [The KnitScape-2024 interface](The-KnitScape-2024-interface)
+* [Basic KnitScape-2024 design operations](Basic-KnitScape-2024-design-operations)
 
