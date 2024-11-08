@@ -8,5 +8,7 @@ KnitScape-2024 is specifically the version of KnitScape described in this 2024 r
 
 For the latest in experimental knitting design and simulation tools by Hannah, go to [https://github.com/knitscape](https://github.com/knitscape)
 
-This wiki includes some basic documentation for how to get started in KnitScape-2024! Jump to
+This wiki includes some basic documentation for how to get started in KnitScape-2024! Jump to:
+* [What is slip and tuck colorwork](what-is-slip-and-tuck-colorwork)
+
 
