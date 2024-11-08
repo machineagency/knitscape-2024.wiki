@@ -12,4 +12,5 @@ This wiki includes some basic documentation for how to get started in KnitScape-
 * [What is slip and tuck colorwork](What-is-slip-and-tuck-colorwork)
 * [The KnitScape-2024 interface](The-KnitScape-2024-interface)
 * [Basic KnitScape-2024 design operations](Basic-KnitScape-2024-design-operations)
+* [KnitScape-2024 design examples](KnitScape-2024-design-examples)
 
