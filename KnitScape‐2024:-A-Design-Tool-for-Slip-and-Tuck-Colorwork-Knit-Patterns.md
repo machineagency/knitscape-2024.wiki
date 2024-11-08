@@ -5,3 +5,5 @@ Hello! KnitScape-2024 is a design tool for slip and tuck colorwork knit patterns
 KnitScape-2024 is specifically the version of KnitScape described in this 2024 research paper:
 
 [Hannah Twigg-Smith, Emily Whiting, and Nadya Peek. 2024. KnitScape: Computational Design and Yarn-Level Simulation of Slip and Tuck Colorwork Knitting Patterns. In Proceedings of the 2024 CHI Conference on Human Factors in Computing Systems (CHI '24). Association for Computing Machinery, New York, NY, USA, Article 860, 1–20. https://doi.org/10.1145/3613904.3642799](https://depts.washington.edu/machines/projects/knitscape/)
+
+For the latest in experimental knitting design and simulation tools by Hannah, go to [https://github.com/knitscape](https://github.com/knitscape)
