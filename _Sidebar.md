@@ -1,3 +1,4 @@
+* [Home](Home)
 * [What is slip and tuck colorwork](What-is-slip-and-tuck-colorwork)
 * [The KnitScape-2024 interface](The-KnitScape-2024-interface)
 * [Basic KnitScape-2024 design operations](Basic-KnitScape-2024-design-operations)
