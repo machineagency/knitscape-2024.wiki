@@ -14,3 +14,5 @@ This wiki includes some basic documentation for how to get started in KnitScape-
 * [Basic KnitScape-2024 design operations](Basic-KnitScape-2024-design-operations)
 * [KnitScape-2024 design examples](KnitScape-2024-design-examples)
 
+We mostly use KnitScape-2024 to knit patterns on a manual knitting machine, specifically a SilverReed 840 with a SilverKnit interface. However, you can also export the knit patterns for hand knitting and for other (manual) knitting machines.
+ 
