@@ -9,6 +9,8 @@ Editing the base repeat affects the knitting operations which are tiled across t
 When you edit the color sequence, it changes the color of the yarn assigned to that row. This color sequence repeats up the chart. 
 [Gif of editing color sequence]
 
+![swapping the colors on a stitch repeat](https://depts.washington.edu/machines/photos/_data/i/upload/2024/11/14/20241114144321-80d91224-me.gif)
+
 
 When you want a better preview of the resulting knit, you can run the physics simulation by clicking the “relax” button.
 [Gif of relaxation running]
