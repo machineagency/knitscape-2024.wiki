@@ -4,7 +4,6 @@ There are two types of special stitches: **slip** and **tuck**. With a slip stit
 
 ![showing slip vs tuck stitches in the knitscape interface](https://depts.washington.edu/machines/photos/upload/2024/11/14/20241114153813-80cbdb64.gif)
 
-
 To draw a vertical line, we want to slip (or tuck) in places where we don’t want the color to show
 
 [vertical line gif]
