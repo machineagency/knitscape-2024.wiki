@@ -2,7 +2,7 @@ Some types of knitting stitches let us cover up the yarn we are currently using 
 
 There are two types of special stitches: **slip** and **tuck**. With a slip stitch, the yarn in work is passed behind the loop from the previous row. For a tuck stitch, a loop of the yarn in work is added to the needle. Slip and tuck stitches look similar from the front, but have different back patterns and textures.
 
-[simple slip and tuck gif]
+![showing slip vs tuck stitches in the knitscape interface](https://depts.washington.edu/machines/photos/upload/2024/11/14/20241114153813-80cbdb64.gif)
 
 
 To draw a vertical line, we want to slip (or tuck) in places where we don’t want the color to show
